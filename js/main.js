@@ -228,18 +228,22 @@
 
   /* ---------- catálogo: busca + filtro ---------- */
   var CATALOG = [
+    { nome: "tts-voice-cloner", tipo: "script", risco: "medio" },
+    { nome: "tts-voice-cloner-f5tts", tipo: "script", risco: "medio" },
+    { nome: "tts-voice-cloner-GPT-SoVITS", tipo: "script", risco: "medio" },
+    { nome: "audio2text-whisper.py", tipo: "script", risco: "baixo" },
+    { nome: "text2audio-piper-tts", tipo: "script", risco: "baixo" },
+    { nome: "autoremove-background-with-rembg.py", tipo: "script", risco: "medio" },
+    { nome: "video-upscale-with-anime4k", tipo: "script", risco: "medio" },
+    { nome: "ocr-shell", tipo: "script", risco: "baixo" },
     { nome: "spritesheet-generator", tipo: "script", risco: "baixo" },
     { nome: "spritesheet-slicer", tipo: "script", risco: "baixo" },
-    { nome: "ascii-theme-select", tipo: "theme", risco: "baixo" },
-    { nome: "help_shell", tipo: "help", risco: "baixo" },
-    { nome: "docker_help", tipo: "help", risco: "baixo" },
-    { nome: "curl_help", tipo: "help", risco: "baixo" },
-    { nome: "clear_art", tipo: "theme", risco: "baixo" },
-    { nome: "password-generate", tipo: "script", risco: "baixo" },
+    { nome: "video2sprite", tipo: "script", risco: "baixo" },
+    { nome: "ascii-theme-select ansi", tipo: "theme", risco: "baixo" },
+    { nome: "shell-utils-update", tipo: "script", risco: "medio" },
+    { nome: "remote-script", tipo: "script", risco: "medio" },
     { nome: "deepseek-cli", tipo: "script", risco: "medio" },
-    { nome: "android-vector2svg", tipo: "script", risco: "baixo" },
-    { nome: "archive_tools.py", tipo: "script", risco: "medio" },
-    { nome: "reboot_wait", tipo: "script", risco: "alto" }
+    { nome: "godot-backup-manager", tipo: "script", risco: "baixo" }
   ];
   var catalogRender = function () {};
   (function catalog() {
