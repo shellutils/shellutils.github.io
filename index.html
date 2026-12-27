@@ -46,8 +46,8 @@
           <a class="btn btn-ghost" href="#cli" data-i18n="hero.explore">Explore the CLI</a>
         </div>
         <div class="install-line">
-          <code><span class="dollar">$</span> bash -c "$(curl -fsSL https://raw.githubusercontent.com/felipefacundes/shell_utils/refs/heads/main/install.sh)"</code>
-          <button class="copy-btn" type="button" data-copy='bash -c "$(curl -fsSL https://raw.githubusercontent.com/felipefacundes/shell_utils/refs/heads/main/install.sh)"'>copy</button>
+          <code><span class="dollar">$</span> curl -fsSL https://raw.githubusercontent.com/felipefacundes/shell_utils/refs/heads/main/install.sh | bash -s -- --shell all --with-oh-my</code>
+          <button class="copy-btn" type="button" data-copy='curl -fsSL https://raw.githubusercontent.com/felipefacundes/shell_utils/refs/heads/main/install.sh | bash -s -- --shell all --with-oh-my'>copy</button>
         </div>
 
         <div class="term hero-term" data-i18n-attr="aria-label:aria.heroTerm" aria-label="shell-utils CLI demo">
@@ -315,8 +315,18 @@
             <h3 data-i18n="inst.card1.title">One command</h3>
             <p data-i18n="inst.card1.p">For anyone who wants the new terminal in under a minute.</p>
             <div class="code-block">
+              <pre><span class="p">$</span> curl -fsSL https://raw.githubusercontent.com/felipefacundes/shell_utils/refs/heads/main/install.sh | bash -s -- --shell all --with-oh-my</pre>
+              <button class="copy-btn" type="button" data-copy='curl -fsSL https://raw.githubusercontent.com/felipefacundes/shell_utils/refs/heads/main/install.sh | bash -s -- --shell all --with-oh-my'>copy</button>
+            </div>
+            <p data-i18n="inst.card1.plain">Without the external frameworks:</p>
+            <div class="code-block">
               <pre><span class="p">$</span> bash -c "$(curl -fsSL https://raw.githubusercontent.com/felipefacundes/shell_utils/refs/heads/main/install.sh)"</pre>
               <button class="copy-btn" type="button" data-copy='bash -c "$(curl -fsSL https://raw.githubusercontent.com/felipefacundes/shell_utils/refs/heads/main/install.sh)"'>copy</button>
+            </div>
+            <p data-i18n="inst.card1.again">Any time later, reinstall or integrate with:</p>
+            <div class="code-block">
+              <pre><span class="p">$</span> shell-utils install --shell all --with-oh-my</pre>
+              <button class="copy-btn" type="button" data-copy="shell-utils install --shell all --with-oh-my">copy</button>
             </div>
             <div class="code-block">
               <pre><span class="p">$</span> shell-utils doctor
